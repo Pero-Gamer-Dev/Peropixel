@@ -1,0 +1,6 @@
+enchanting:
+  skill-success-bonus-per-level: 0.01
+  luck-success-bonus: 0.002
+  over-enchant-multiplier: 0.60
+  abyss-drain-tick-interval: 40
+debug: false

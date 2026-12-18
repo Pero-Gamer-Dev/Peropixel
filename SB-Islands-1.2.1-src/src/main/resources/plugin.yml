@@ -1,0 +1,43 @@
+name: SB-Islands
+version: "1.2.5"
+main: com.peropixel.sbislands.SBIslands
+api-version: "1.21"
+author: Peropixel
+description: >-
+  Full-featured SkyBlock island system: island types, trait system, skill trees,
+  dynamic events, build limits, reviews and a full /is command suite.
+  All data is persisted via SB-DatabaseCore.
+
+depend:
+  - SB-DatabaseCore
+
+load: POSTWORLD
+loadbefore: []
+softdepend:
+  - Multiverse-Core
+  - MultiWorld
+
+commands:
+  is:
+    description: Main island command
+    aliases: [island, sky]
+    usage: /is <subcommand>
+    permission: sbislands.use
+  isadmin:
+    description: Island admin command
+    usage: /isadmin <subcommand>
+    permission: sbislands.admin
+
+permissions:
+  sbislands.use:
+    description: Allows use of /is commands
+    default: true
+  sbislands.admin:
+    description: Allows use of /isadmin commands
+    default: op
+  sbislands.bypass.limits:
+    description: Bypass build limits
+    default: op
+  sbislands.bypass.protection:
+    description: Build anywhere in the island world
+    default: op

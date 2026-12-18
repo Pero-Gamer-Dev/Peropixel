@@ -1,0 +1,5 @@
+package com.peropixel.sbquests.model;
+public enum QuestRewardType {
+    COINS,SKILL_XP,COLLECTION_XP,ITEM,ENCHANTED_MATERIAL,
+    RECIPE_UNLOCK,MINION_UPGRADE,ISLAND_UPGRADE,CRATE_KEY,REPUTATION
+}

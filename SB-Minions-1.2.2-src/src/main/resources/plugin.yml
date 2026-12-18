@@ -1,0 +1,38 @@
+name: SB-Minions
+version: "1.2.5"
+main: com.peropixel.sbminions.SBMinions
+api-version: "1.21"
+author: Peropixel
+description: AI-driven SkyBlock minion engine inspired by Hypixel.
+
+depend:
+  - SB-DatabaseCore
+softdepend:
+  - SB-Islands
+  - SB-Economy
+  - SB-Skills
+
+load: POSTWORLD
+
+commands:
+  minion:
+    description: Minion commands
+    aliases: [minions, mn]
+    usage: /minion <subcommand>
+    permission: sbminions.use
+  minionadmin:
+    description: Minion admin commands
+    aliases: [mnadmin]
+    usage: /minionadmin <subcommand>
+    permission: sbminions.admin
+
+permissions:
+  sbminions.use:
+    description: Use /minion
+    default: true
+  sbminions.admin:
+    description: Admin minion commands
+    default: op
+  sbminions.bypass.limit:
+    description: Bypass minion placement limit
+    default: op

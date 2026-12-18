@@ -1,0 +1,27 @@
+name: SB-Enchanting
+version: '1.0.0'
+main: com.peropixel.sbenchanting.SBEnchanting
+api-version: '1.21'
+author: Peropixel
+description: Custom progression-based Enchanting System for Peropixel SkyBlock.
+depend:
+  - SB-DatabaseCore
+softdepend:
+  - SB-Items
+  - SB-Skills
+  - SB-Profiles
+  - SB-Economy
+load: POSTWORLD
+commands:
+  enchant:
+    description: Enchanting commands
+    aliases: [enc, enchanting]
+    usage: /enchant <subcommand>
+    permission: sbenchanting.use
+permissions:
+  sbenchanting.use:
+    description: Use the enchanting system
+    default: true
+  sbenchanting.admin:
+    description: Admin enchanting commands
+    default: op

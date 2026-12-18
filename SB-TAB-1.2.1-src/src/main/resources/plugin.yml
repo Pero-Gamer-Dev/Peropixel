@@ -1,0 +1,23 @@
+name: SB-TAB
+version: '${project.version}'
+main: com.peropixel.sbtab.SBTAB
+api-version: '1.21'
+author: Peropixel
+description: Peropixel Network tablist, nametags, and scoreboard for SkyBlock.
+softdepend:
+  - SB-Economy
+  - PlaceholderAPI
+  - SB-Admins
+commands:
+  sb:
+    description: Toggle the scoreboard (or /sb reload)
+    aliases: [scoreboard]
+    permission: sbtab.scoreboard
+permissions:
+  sbtab.scoreboard:
+    default: true
+  sbtab.staff:
+    default: op
+  sbtab.admin:
+    description: Use /sb reload
+    default: op

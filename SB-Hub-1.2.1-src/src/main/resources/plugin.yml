@@ -1,0 +1,57 @@
+name: SB-Hub
+version: "1.2.5"
+main: com.peropixel.sbhub.SBHub
+api-version: "1.21"
+author: Peropixel
+description: Hub orchestrator — NPCs, Bazaar, Shops, Dialogues, Spawn.
+
+depend:
+  - SB-DatabaseCore
+softdepend:
+  - SB-Economy
+  - SB-Items
+  - SB-Skills
+  - SB-Minions
+  - SB-Crafting
+  - SB-Enchanting
+  - SB-Collections
+  - SB-Quests
+  - SB-Islands
+  - SB-Profiles
+  - SkinsRestorer
+  - Citizens
+
+load: POSTWORLD
+
+commands:
+  hub:
+    description: SB-Hub commands (spawn, NPCs, bazaar, shop)
+    aliases: [sbhub]
+    usage: /hub <spawn|setspawn|barn|setbarnspawn|npc|bazaar|shop|reload>
+  bazaar:
+    description: Open the Bazaar
+    aliases: [bz]
+    usage: /bazaar
+    permission: sbhub.bazaar
+  shop:
+    description: Open the Server Shop
+    aliases: [store]
+    usage: /shop [id]
+    permission: sbhub.shop
+
+permissions:
+  sbhub.admin:
+    description: Full Hub admin access (NPC, setspawn, reload)
+    default: op
+  sbhub.spawn:
+    description: Teleport to hub spawn via /hub spawn
+    default: true
+  sbhub.barn:
+    description: Teleport to barn via /hub barn
+    default: true
+  sbhub.bazaar:
+    description: Use the Bazaar
+    default: true
+  sbhub.shop:
+    description: Use the Shop
+    default: true

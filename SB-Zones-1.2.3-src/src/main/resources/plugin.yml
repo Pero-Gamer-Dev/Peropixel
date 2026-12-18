@@ -1,0 +1,38 @@
+name: SB-Zones
+version: '1.2.3'
+main: com.peropixel.sbzones.SBZones
+api-version: '1.21'
+author: Peropixel
+description: Zone protection and block regeneration for Peropixel SkyBlock.
+
+depend:
+  - SB-DatabaseCore
+softdepend:
+  - SB-Skills
+  - SB-Collections
+  - SB-Quests
+  - SB-Profiles
+
+load: POSTWORLD
+
+commands:
+  zone:
+    description: Zone management
+    aliases: [z]
+    usage: /zone [subcommand]
+    permission: sbzones.use
+  zones:
+    description: Alias for /zone
+    usage: /zones [subcommand]
+    permission: sbzones.use
+
+permissions:
+  sbzones.use:
+    description: View zone info
+    default: true
+  sbzones.admin:
+    description: Full zone administration
+    default: op
+  sbzones.bypass:
+    description: Bypass all zone protections
+    default: op

@@ -1,0 +1,181 @@
+name: SB-Admins
+version: '${project.version}'
+main: com.peropixel.sbadmins.SBAdmins
+api-version: '1.21'
+author: Peropixel
+description: Native Peropixel staff platform — ranks, permissions, moderation, panel.
+
+softdepend:
+  - SB-DatabaseCore
+  - SB-Profiles
+  - SB-Economy
+  - SB-Menus
+  - SB-Hub
+  - SB-VIPs
+  - SB-Quests
+  - SB-Zones
+  - SB-Islands
+  - SB-Items
+  - SB-Skills
+  - SB-Collections
+  - SB-Crafting
+  - SB-Enchanting
+  - SB-Minions
+  - SB-Combat
+
+load: POSTWORLD
+
+commands:
+  admins:
+    description: Staff platform root command
+    aliases: [admin, sbadmins, staff, staffpanel]
+    usage: /admin setup rank <rank> <player> | /admins [help|panel|list|online|give|remove|promote|demote|setup|rank|permission|reload]
+  kick:
+    description: Kick a player
+    usage: /kick <player> [reason]
+  ban:
+    description: Permanently ban a player
+    usage: /ban <player> [reason]
+  tempban:
+    description: Temporarily ban a player
+    usage: /tempban <player> <duration> [reason]
+  unban:
+    description: Unban a player
+    usage: /unban <player>
+  mute:
+    description: Permanently mute a player
+    usage: /mute <player> [reason]
+  tempmute:
+    description: Temporarily mute a player
+    usage: /tempmute <player> <duration> [reason]
+  unmute:
+    description: Unmute a player
+    usage: /unmute <player>
+  warn:
+    description: Warn a player
+    usage: /warn <player> [reason]
+  freeze:
+    description: Freeze or unfreeze a player
+    usage: /freeze <player>
+  unfreeze:
+    description: Unfreeze a player
+    usage: /unfreeze <player>
+  vanish:
+    description: Toggle vanish
+    aliases: [v]
+    usage: /vanish [player]
+  unvanish:
+    description: Remove vanish from a player or yourself
+    usage: /unvanish [player]
+  nick:
+    description: Set or clear a nickname
+    usage: /nick [name|off] or /nick <player> <name|off>
+  invsee:
+    description: Inspect a player's inventory
+    usage: /invsee <player>
+  endersee:
+    description: Inspect a player's ender chest
+    usage: /endersee <player>
+  staffchat:
+    description: Toggle or send staff chat
+    aliases: [sc]
+    usage: /staffchat [message]
+  report:
+    description: Report a player
+    usage: /report <player> <reason>
+  reports:
+    description: View open reports
+    usage: /reports [close <id>]
+
+permissions:
+  sbadmins.use:
+    description: Open staff list / basic staff access
+    default: op
+  sbadmins.panel:
+    description: Open the staff panel (GUI)
+    default: op
+  sbadmins.setup:
+    description: Assign ranks with /admin setup rank
+    default: op
+  sbadmins.member:
+    description: Default player rank
+    default: true
+  sbadmins.report:
+    description: Submit a player report
+    default: true
+  sbadmins.reports:
+    description: View and close reports
+    default: op
+  sbadmins.tp:
+    default: op
+  sbadmins.staffchat:
+    default: op
+  sbadmins.sc:
+    default: op
+  sbadmins.warn:
+    default: op
+  sbadmins.freeze:
+    default: op
+  sbadmins.kick:
+    default: op
+  sbadmins.mute:
+    default: op
+  sbadmins.tempmute:
+    default: op
+  sbadmins.unmute:
+    default: op
+  sbadmins.ban:
+    default: op
+  sbadmins.tempban:
+    default: op
+  sbadmins.unban:
+    default: op
+  sbadmins.vanish:
+    default: op
+  sbadmins.nick:
+    default: op
+  sbadmins.nick.others:
+    description: Change another player's nickname
+    default: op
+  sbadmins.invsee:
+    default: op
+  sbadmins.endersee:
+    default: op
+  sbadmins.staff.manage:
+    default: op
+  sbadmins.rank.manage:
+    default: op
+  sbadmins.server.manage:
+    default: op
+  sbadmins.debug:
+    default: op
+  sbadmins.*:
+    default: op
+    children:
+      sbadmins.use: true
+      sbadmins.panel: true
+      sbadmins.setup: true
+      sbadmins.member: true
+      sbadmins.report: true
+      sbadmins.reports: true
+      sbadmins.tp: true
+      sbadmins.staffchat: true
+      sbadmins.sc: true
+      sbadmins.warn: true
+      sbadmins.freeze: true
+      sbadmins.kick: true
+      sbadmins.mute: true
+      sbadmins.tempmute: true
+      sbadmins.unmute: true
+      sbadmins.ban: true
+      sbadmins.tempban: true
+      sbadmins.unban: true
+      sbadmins.vanish: true
+      sbadmins.nick: true
+      sbadmins.nick.others: true
+      sbadmins.invsee: true
+      sbadmins.endersee: true
+      sbadmins.staff.manage: true
+      sbadmins.rank.manage: true
+      sbadmins.server.manage: true
+      sbadmins.debug: true

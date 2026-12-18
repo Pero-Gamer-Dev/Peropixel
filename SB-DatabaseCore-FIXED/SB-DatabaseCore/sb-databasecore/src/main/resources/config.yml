@@ -1,0 +1,59 @@
+# =====================================================
+#  SB-DatabaseCore configuration
+# =====================================================
+
+mysql:
+  host: "127.0.0.1"
+  port: 3306
+  database: "sbcore"
+  username: "root"
+  password: "password"
+  useSSL: false
+  # Extra JDBC parameters appended to the connection URL
+  parameters: "useUnicode=true&characterEncoding=utf8&autoReconnect=true&serverTimezone=UTC"
+
+  # HikariCP connection pool settings
+  pool:
+    maximum-pool-size: 10
+    minimum-idle: 2
+    connection-timeout-ms: 30000
+    idle-timeout-ms: 600000
+    max-lifetime-ms: 1800000
+    pool-name: "SBCore-Pool"
+
+# Number of worker threads used for async database queries
+async-pool-size: 4
+
+# Retry behaviour for transient database errors (e.g. brief MySQL restarts
+# or network blips). Each failed operation is retried up to max-attempts
+# times, waiting delay-ms between attempts.
+retry:
+  max-attempts: 3
+  delay-ms: 1000
+
+# Local disk fallback used when the database is still unreachable after all
+# retry attempts. Failed saves are written as JSON to
+# plugins/SB-DatabaseCore/failsafe/ and automatically retried:
+#  - dirty records are retried by the next auto-save cycle while a player
+#    is online
+#  - the recovery task below retries pending files directly, which covers
+#    players who have already disconnected
+# Disabling this means unsaved changes are LOST if the database is
+# unreachable when a save is attempted.
+failsafe:
+  enabled: true
+  recovery-interval-minutes: 2
+
+# Periodic auto-save of all cached, modified player data.
+# Set interval-minutes to 0 to disable periodic saving (data is still
+# saved on player quit and on server shutdown).
+auto-save:
+  interval-minutes: 5
+
+cache:
+  # How many seconds to keep a player's data cached after they disconnect.
+  # 0 = save and remove from cache immediately on quit.
+  unload-delay-seconds: 0
+
+# When true, logs extra information (auto-save timings, etc.)
+debug: false

@@ -1,0 +1,39 @@
+plugin:
+  name: "SB-Sentinel"
+  version: "1.0.0"
+
+server:
+  mode: "SKYBLOCK"
+
+analysis:
+  enabled: true
+  join-grace-ticks: 60
+
+violations:
+  decay: true
+  decay-interval-seconds: 30
+  decay-amount: 1
+  max-vl: 100
+
+evidence:
+  enabled: true
+  buffer-size: 24
+  retain-recent: 200
+
+alerts:
+  enabled: true
+  minimum-confidence: HIGH
+  cooldown-ms: 8000
+  staff-channel: true
+  console: false
+
+automatic_punishment:
+  enabled: false
+
+safe-mode: true
+
+debug:
+  enabled: false
+
+storage:
+  prefer-database: true

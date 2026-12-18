@@ -1,0 +1,37 @@
+name: SB-Skills
+version: '${project.version}'
+main: com.peropixel.sbskills.SBSkills
+api-version: '1.21'
+author: Peropixel
+description: >-
+  Peropixel Unique Skills System. Dual progression (level + chosen
+  specialization path), active cooldown abilities, cross-skill synergy,
+  missions, and a skill-token perk tree. Backed by SB-DatabaseCore,
+  integrated with SB-Profiles and SB-Islands.
+
+depend:
+  - SB-DatabaseCore
+softdepend:
+  - SB-Profiles
+  - SB-Islands
+
+load: POSTWORLD
+
+commands:
+  skill:
+    description: Main skills command
+    aliases: [skills, sk]
+    usage: /skill <subcommand>
+    permission: sbskills.use
+  skilladmin:
+    description: Admin skills command
+    usage: /skilladmin <subcommand>
+    permission: sbskills.admin
+
+permissions:
+  sbskills.use:
+    description: Allows use of /skill commands
+    default: true
+  sbskills.admin:
+    description: Allows use of /skilladmin commands
+    default: op

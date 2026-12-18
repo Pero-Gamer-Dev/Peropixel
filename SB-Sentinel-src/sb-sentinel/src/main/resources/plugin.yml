@@ -1,0 +1,65 @@
+name: SB-Sentinel
+version: '${project.version}'
+main: com.peropixel.sbsentinel.SBSentinel
+api-version: '1.21'
+author: Peropixel
+description: Skyblock anti-cheat — detection, evidence, alerts, mitigation.
+
+softdepend:
+  - SB-DatabaseCore
+  - SB-Admins
+  - SB-Combat
+  - SB-Zones
+  - SB-Economy
+  - SB-Items
+  - SB-Islands
+  - SB-Skills
+  - SB-Collections
+  - SB-Quests
+  - SB-Hub
+  - SB-Menus
+  - SB-VIPs
+
+load: POSTWORLD
+
+commands:
+  sentinel:
+    description: SB-Sentinel staff command
+    aliases: [ss, sac]
+    usage: /sentinel [status|alerts|inspect|evidence|violations|checks|exempt|reload|panel]
+
+permissions:
+  sentinel.use:
+    default: true
+  sentinel.status:
+    default: true
+  sentinel.admin:
+    default: op
+  sentinel.alerts:
+    default: op
+  sentinel.inspect:
+    default: op
+  sentinel.evidence:
+    default: op
+  sentinel.history:
+    default: op
+  sentinel.exempt:
+    default: op
+  sentinel.debug:
+    default: op
+  sentinel.statistics:
+    default: op
+  sentinel.check.manage:
+    default: op
+  sentinel.config:
+    default: op
+  sentinel.*:
+    default: op
+    children:
+      sentinel.admin: true
+      sentinel.alerts: true
+      sentinel.inspect: true
+      sentinel.evidence: true
+      sentinel.exempt: true
+      sentinel.debug: true
+      sentinel.check.manage: true

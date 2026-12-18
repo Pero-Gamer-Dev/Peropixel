@@ -1,0 +1,157 @@
+menu-item:
+  enabled: true
+  material: NETHER_STAR
+  name: "&b✦ Skyblock Menu"
+  lore:
+    - "&7Right-click to open your"
+    - "&7Skyblock Menu."
+  slot: 8
+  slot-mode: AUTO_RESTORE   # FIXED_SLOT | FREE_SLOT | AUTO_RESTORE
+  give-on-join: true
+  prevent-drop: true
+  prevent-move: false
+  prevent-store: true
+  unique: true
+
+menu:
+  title: "&6✦ Skyblock Menu"
+  size: 45
+  fill-empty: true
+  fill-material: GRAY_STAINED_GLASS_PANE
+  sounds: true
+
+buttons:
+  profile:
+    enabled: true
+    slot: 10
+    material: PLAYER_HEAD
+    name: "&bProfile"
+    lore:
+      - "&7View your SkyBlock profile."
+    action: PROFILE
+    command: "profile"
+    plugin: SB-Profiles
+  skills:
+    enabled: true
+    slot: 12
+    material: EXPERIENCE_BOTTLE
+    name: "&aSkills"
+    lore:
+      - "&7Open the skills menu."
+    action: COMMAND
+    command: "skill"
+    plugin: SB-Skills
+  collections:
+    enabled: true
+    slot: 14
+    material: BOOKSHELF
+    name: "&dCollections"
+    lore:
+      - "&7Open collections."
+    action: COMMAND
+    command: "collection"
+    plugin: SB-Collections
+  crafting:
+    enabled: true
+    slot: 16
+    material: CRAFTING_TABLE
+    name: "&eCrafting"
+    lore:
+      - "&7Open the crafting menu."
+    action: COMMAND
+    command: "craft"
+    plugin: SB-Crafting
+  enchanting:
+    enabled: true
+    slot: 19
+    material: ENCHANTING_TABLE
+    name: "&5Enchanting"
+    lore:
+      - "&7Open the enchanting table."
+    action: COMMAND
+    command: "enchant"
+    plugin: SB-Enchanting
+  island:
+    enabled: true
+    slot: 21
+    material: GRASS_BLOCK
+    name: "&2Island"
+    lore:
+      - "&7Open island controls."
+    action: COMMAND
+    command: "is"
+    plugin: SB-Islands
+  minions:
+    enabled: true
+    slot: 23
+    material: PLAYER_HEAD
+    name: "&aMinions"
+    lore:
+      - "&7Manage your minions."
+    action: COMMAND
+    command: "minion"
+    plugin: SB-Minions
+  trade:
+    enabled: true
+    slot: 25
+    material: EMERALD
+    name: "&aTrade"
+    lore:
+      - "&7Open player trading."
+    action: COMMAND
+    command: "trade"
+    plugin: SB-Economy
+  armor-vault:
+    enabled: true
+    slot: 28
+    material: ARMOR_STAND
+    name: "&6Armor Vault"
+    lore:
+      - "&7Store and swap armor sets."
+    action: VAULT
+  time:
+    enabled: true
+    slot: 30
+    material: CLOCK
+    name: "&eTime"
+    lore:
+      - "&7View SkyBlock time."
+    action: TIME
+  settings:
+    enabled: true
+    slot: 32
+    material: COMPARATOR
+    name: "&7Settings"
+    lore:
+      - "&7Menu preferences."
+    action: SETTINGS
+  help:
+    enabled: true
+    slot: 34
+    material: OAK_SIGN
+    name: "&fHelp"
+    lore:
+      - "&7Commands and tips."
+    action: HELP
+
+time:
+  world: world
+  show-day: true
+  format-24h: false
+
+armor-vault:
+  maximum-slots: 5
+  allow-partial-sets: true
+  slots:
+    1:
+      required-collection-level: 0
+    2:
+      required-collection-level: 10
+    3:
+      required-collection-level: 20
+    4:
+      required-collection-level: 30
+    5:
+      required-collection-level: 40
+
+debug: false

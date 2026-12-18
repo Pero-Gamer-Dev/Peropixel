@@ -1,0 +1,43 @@
+mobs:
+  # Tick interval for AI updates (default 2 = 10/s)
+  tick-interval: 2
+  # Max custom mobs allowed per chunk
+  max-per-chunk: 8
+  # Max total live custom mobs globally
+  max-global: 500
+  # Remove custom mobs on plugin disable
+  remove-on-disable: true
+
+autospawn:
+  # Spawn points only run while a player is within this many blocks
+  activation-radius: 48
+  # Seconds before a killed mob is replaced
+  respawn-seconds: 60
+  # Hard limit of spawns per 2s cycle (stops lag spikes)
+  max-spawns-per-tick: 3
+
+damage:
+  # Minimum damage dealt (prevents 0-damage hits)
+  minimum-damage: 1
+  # Enable damage indicators (floating text)
+  show-indicators: true
+  # Base crit chance (added to player stats)
+  base-crit-chance: 0.05
+  # Base crit damage multiplier
+  base-crit-damage: 1.5
+
+display:
+  # Show health bars above mobs
+  health-bars: true
+  # Boss bar for elite+ mobs
+  boss-bars: true
+  # Damage indicator lifetime (ticks)
+  indicator-lifetime: 16
+
+loot:
+  # Coin multiplier on all mob drops
+  coin-multiplier: 1.0
+  # Max contributors who receive item drops
+  max-loot-recipients: 3
+
+debug: false

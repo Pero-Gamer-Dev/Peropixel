@@ -1,0 +1,44 @@
+bazaar:
+  # How often prices update (ticks). 1200 = 60 seconds.
+  price-update-ticks: 1200
+  # Mean reversion rate per snapshot (0.02 = 2% pull toward base price)
+  mean-reversion-rate: 0.02
+  # Buy/sell spread (0.04 = 4%)
+  spread: 0.04
+
+npcs:
+  # Ticks to wait before spawning NPCs after server start
+  spawn-delay-ticks: 2
+  # Whether to fetch skins (Mojang / SkinsRestorer). Requires internet if no cache.
+  fetch-skins: true
+  # Citizens NPCs turn their head to look at nearby players.
+  look-at-players: true
+
+# Hub spawn location — set in-game with /hub setspawn
+# Cross-world teleport works (e.g. from player island to hub world).
+spawn:
+  world: ""
+  x: 0.5
+  y: 64.0
+  z: 0.5
+  yaw: 0.0
+  pitch: 0.0
+
+shops:
+  # Default shop opened by /shop
+  default-shop: general
+
+debug: false
+
+# Magic Souls
+magic-souls:
+  total: 15
+
+# Barn world spawn — set with /hub setbarnspawn, teleport with /hub barn
+barn:
+  world: "barn"
+  x: 0.5
+  y: 64.0
+  z: 0.5
+  yaw: 0.0
+  pitch: 0.0

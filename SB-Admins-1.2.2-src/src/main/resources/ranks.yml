@@ -1,0 +1,336 @@
+version: 3
+
+# ============================================================
+# Peropixel Network – SB-Admins ranks (v1.2.1, file version 3)
+# Staff ranks + player ranks. '+' suffixes use gold colour.
+# A pack here is merged with the pack of the same name in config.yml (permission-packs),
+# so nodes listed in either file are granted.
+# ============================================================
+
+packs:
+  player:
+    - "sbeconomy.balance"
+    - "sbeconomy.pay"
+    - "sbeconomy.baltop"
+    - "sbhub.spawn"
+    - "sbhub.barn"
+    - "sbhub.bazaar"
+    - "sbhub.shop"
+    - "sbislands.use"
+    - "sbitems.use"
+    - "sbmenus.use"
+    - "sbminions.use"
+    - "sbprofiles.use"
+    - "sbskills.use"
+    - "sbcollections.use"
+    - "sbcrafting.use"
+    - "sbenchanting.use"
+    - "sbquests.use"
+    - "sbzones.use"
+    - "sbadmins.member"
+    - "sbadmins.report"
+  vip:
+    - "sbvips.use"
+  mvp:
+    - "sbminions.bypass.limit"
+  staff:
+    - "sbadmins.use"
+    - "sbadmins.report"
+    - "sbadmins.reports"
+    - "sbadmins.tp"
+    - "sbadmins.staffchat"
+    - "sbadmins.sc"
+  moderation:
+    - "sbadmins.warn"
+    - "sbadmins.freeze"
+    - "sbadmins.unfreeze"
+    - "sbadmins.kick"
+    - "sbadmins.mute"
+    - "sbadmins.tempmute"
+    - "sbadmins.unmute"
+    - "sbadmins.tempban"
+    - "sbadmins.vanish"
+    - "sbadmins.unvanish"
+  administration:
+    - "sbadmins.panel"
+    - "sbadmins.ban"
+    - "sbadmins.unban"
+    - "sbadmins.invsee"
+    - "sbadmins.endersee"
+    - "sbadmins.nick"
+    - "sbadmins.nick.others"
+    - "sbadmins.staff.manage"
+  management:
+    - "sbadmins.rank.manage"
+    - "sbadmins.server.manage"
+    - "sbadmins.staff.manage"
+  developer:
+    - "sbadmins.*"
+    - "sbadmins.debug"
+    - "minecraft.command.*"
+  owner:
+    - "sbadmins.*"
+    - "minecraft.command.*"
+
+ranks:
+  # ─── STAFF ───────────────────────────────────────────────
+  owner:
+    display-name: "Owner"
+    weight: 1000
+    prefix: "&6&l[OWNER]&r "
+    name-color: "&6"
+    chat-color: "&f"
+    staff-access: true
+    packs: [player, staff, moderation, administration, management, developer, owner]
+    permissions: ["sbadmins.*", "minecraft.command.*"]
+
+  m_admin:
+    display-name: "M.Admin"
+    weight: 950
+    prefix: "&c&l[M.ADMIN]&r "
+    name-color: "&c"
+    chat-color: "&f"
+    staff-access: true
+    packs: [player, staff, moderation, administration, management, developer]
+    permissions: ["sbadmins.*", "minecraft.command.*"]
+
+  dev:
+    display-name: "Dev"
+    weight: 900
+    prefix: "&b&l[DEV]&r "
+    name-color: "&b"
+    chat-color: "&f"
+    staff-access: true
+    packs: [player, staff, moderation, administration, management, developer]
+    permissions:
+      - "sbadmins.*"
+      - "minecraft.command.*"
+
+  head_exe:
+    display-name: "Head.exe"
+    weight: 850
+    prefix: "&5&l[HEAD.EXE]&r "
+    name-color: "&5"
+    chat-color: "&f"
+    staff-access: true
+    packs: [player, staff, moderation, administration, management]
+    permissions: []
+
+  sr_admin:
+    display-name: "Sr.Admin"
+    weight: 800
+    prefix: "&4[SR.ADMIN] "
+    name-color: "&4"
+    chat-color: "&f"
+    staff-access: true
+    packs: [player, staff, moderation, administration]
+    permissions: []
+
+  admin:
+    display-name: "Admin"
+    weight: 750
+    prefix: "&c[ADMIN] "
+    name-color: "&c"
+    chat-color: "&f"
+    staff-access: true
+    packs: [player, staff, moderation, administration]
+    permissions: []
+
+  mod_exe:
+    display-name: "Mod.exe"
+    weight: 700
+    prefix: "&d[MOD.EXE] "
+    name-color: "&d"
+    chat-color: "&f"
+    staff-access: true
+    packs: [player, staff, moderation]
+    permissions:
+      - "sbadmins.ban"
+
+  gm:
+    display-name: "GM"
+    weight: 650
+    prefix: "&9[GM] "
+    name-color: "&9"
+    chat-color: "&f"
+    staff-access: true
+    packs: [player, staff, moderation]
+    permissions: []
+
+  sr_mod:
+    display-name: "Sr.Mod"
+    weight: 600
+    prefix: "&9[SR.MOD] "
+    name-color: "&9"
+    chat-color: "&f"
+    staff-access: true
+    packs: [player, staff, moderation]
+    permissions: []
+
+  mod:
+    display-name: "Mod"
+    weight: 550
+    prefix: "&9[MOD] "
+    name-color: "&9"
+    chat-color: "&f"
+    staff-access: true
+    packs: [player, staff, moderation]
+    permissions: []
+
+  helper:
+    display-name: "Helper"
+    weight: 500
+    prefix: "&a[HELPER] "
+    name-color: "&a"
+    chat-color: "&f"
+    staff-access: true
+    packs: [player, staff]
+    permissions:
+      - "sbadmins.warn"
+      - "sbadmins.mute"
+      - "sbadmins.tempmute"
+      - "sbadmins.unmute"
+      - "sbadmins.freeze"
+
+  builder:
+    display-name: "Builder"
+    weight: 480
+    prefix: "&2[BUILDER] "
+    name-color: "&2"
+    chat-color: "&f"
+    staff-access: true
+    packs: [player, staff]
+    permissions:
+      - "sbadmins.warn"
+      - "sbadmins.mute"
+      - "sbadmins.tempmute"
+      - "sbadmins.unmute"
+      - "sbadmins.freeze"
+
+  designer:
+    display-name: "Designer"
+    weight: 470
+    prefix: "&d[DESIGNER] "
+    name-color: "&d"
+    chat-color: "&f"
+    staff-access: true
+    packs: [player, staff]
+    permissions:
+      - "sbadmins.warn"
+      - "sbadmins.mute"
+      - "sbadmins.tempmute"
+      - "sbadmins.unmute"
+      - "sbadmins.freeze"
+
+  # ─── PLAYER RANKS ────────────────────────────────────────
+  # Note: '+' rendered in gold (&6)
+  sss_plus3:
+    display-name: "SSS&6+++&r"
+    weight: 400
+    prefix: "&c&l[SSS&6+++&c]&r "
+    name-color: "&c"
+    chat-color: "&f"
+    staff-access: false
+    packs: [player, vip, mvp]
+    permissions: []
+
+  ss_plus2:
+    display-name: "SS&6++&r"
+    weight: 380
+    prefix: "&c&l[SS&6++&c]&r "
+    name-color: "&c"
+    chat-color: "&f"
+    staff-access: false
+    packs: [player, vip, mvp]
+    permissions: []
+
+  s_plus:
+    display-name: "S&6+&r"
+    weight: 360
+    prefix: "&c&l[S&6+&c]&r "
+    name-color: "&c"
+    chat-color: "&f"
+    staff-access: false
+    packs: [player, vip, mvp]
+    permissions: []
+
+  s:
+    display-name: "S"
+    weight: 340
+    prefix: "&c&l[S]&r "
+    name-color: "&c"
+    chat-color: "&f"
+    staff-access: false
+    packs: [player, vip, mvp]
+    permissions: []
+
+  yt:
+    display-name: "YT"
+    weight: 320
+    prefix: "&c&l[YT]&r "
+    name-color: "&c"
+    chat-color: "&f"
+    staff-access: false
+    packs: [player, vip, mvp]
+    permissions: []
+
+  mvp_plus2:
+    display-name: "MVP&6++&r"
+    weight: 300
+    prefix: "&b[MVP&6++&b] "
+    name-color: "&b"
+    chat-color: "&f"
+    staff-access: false
+    packs: [player, vip, mvp]
+    permissions: []
+
+  mvp_plus:
+    display-name: "MVP&6+&r"
+    weight: 280
+    prefix: "&b[MVP&6+&b] "
+    name-color: "&b"
+    chat-color: "&f"
+    staff-access: false
+    packs: [player, vip, mvp]
+    permissions: []
+
+  mvp:
+    display-name: "MVP"
+    weight: 260
+    prefix: "&b[MVP] "
+    name-color: "&b"
+    chat-color: "&f"
+    staff-access: false
+    packs: [player, vip, mvp]
+    permissions: []
+
+  vip_plus:
+    display-name: "VIP&6+&r"
+    weight: 240
+    prefix: "&a[VIP&6+&a] "
+    name-color: "&a"
+    chat-color: "&f"
+    staff-access: false
+    packs: [player, vip]
+    permissions: []
+
+  vip:
+    display-name: "VIP"
+    weight: 220
+    prefix: "&a[VIP] "
+    name-color: "&a"
+    chat-color: "&f"
+    staff-access: false
+    packs: [player, vip]
+    permissions: []
+
+  member:
+    display-name: "Member"
+    weight: 100
+    prefix: "&7"
+    name-color: "&7"
+    chat-color: "&f"
+    staff-access: false
+    packs: [player]
+    permissions: []
+    default: true

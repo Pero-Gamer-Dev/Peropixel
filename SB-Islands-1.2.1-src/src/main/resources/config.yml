@@ -1,0 +1,86 @@
+# =====================================================
+#  SB-Islands configuration
+# =====================================================
+
+config-version: 2
+
+island:
+  # Void world that holds every island. Created automatically (empty void) if it does not exist.
+  # You do NOT need to upload a map: the island below is built into the plugin.
+  world-name: "islands"
+
+  # Default island size in blocks (build area width; border is size / 2 from the centre).
+  default-size: 100
+
+  # Distance between island centres. 800 keeps islands unreachable from each other.
+  cell-size: 800
+
+  # Creating an island is FREE. There is no gem / coin cost anywhere in SB-Islands.
+
+  # Starter chest and hub portal (the portal sends players back to the hub).
+  starter-chest: true
+  hub-portal: true
+
+  # The island that is pasted for every new private island.
+  #  - Default: the Peropixel island map, bundled in the jar and copied to
+  #    plugins/SB-Islands/templates/default.sbisland on first start.
+  #  - To use a different island: stand on the surface at the centre of your build and run
+  #    /isadmin template save [radius]   (writes the file and reloads it), or drop your own
+  #    .sbisland file into plugins/SB-Islands/templates/ and set "file" below, then /isadmin template reload.
+  template:
+    enabled: true
+    file: "default.sbisland"
+    # Offsets from the island centre (blocks). The defaults fit the bundled island.
+    chest-offset-x: 2
+    chest-offset-z: 0
+    portal-offset-x: -3
+    portal-offset-z: 6
+
+  # Whether new players are automatically shown the creation GUI when they
+  # join for the first time (before they have an island).
+  auto-open-create-gui: true
+
+# -----------------------------------------------------------------
+# Event system
+# -----------------------------------------------------------------
+events:
+  # How often the scheduler checks each online island for a potential event.
+  check-interval-minutes: 5
+
+  # Probability that any given check actually fires an event on the island
+  # (0.0–1.0). Islands with synergistic traits see their specific event
+  # more often (weight doubled in the random selection).
+  fire-chance: 0.15
+
+# -----------------------------------------------------------------
+# Skill XP rewards (base amounts before type multiplier)
+# -----------------------------------------------------------------
+xp:
+  block-placed: 1
+  ore-broken: 15
+  normal-block-broken: 2
+  mob-killed-hostile: 20
+  mob-killed-passive: 5
+  crop-growth-tick: 5
+  total-xp-from-skill: 0.25   # fraction of skill XP added to island total XP
+
+# -----------------------------------------------------------------
+# Build limits (base values — see BuildLimits.java for the full
+# scaling formula including island level and Utility skill)
+# -----------------------------------------------------------------
+limits:
+  blocks-base: 5000
+  blocks-per-level: 500
+  entities-base: 50
+  entities-per-level: 5
+  hoppers-base: 10
+  hoppers-per-level: 2
+  generators-base: 5
+  generators-per-level: 1
+  storage-base: 30
+  storage-per-level: 3
+
+# -----------------------------------------------------------------
+# Misc
+# -----------------------------------------------------------------
+debug: false

@@ -1,0 +1,31 @@
+name: SB-Profiles
+version: '${project.version}'
+main: com.peropixel.sbprofiles.SBProfiles
+api-version: '1.21'
+author: Peropixel
+description: >-
+  Multiple-profile system for Peropixel SkyBlock. Each profile has its own
+  island, coins, skills and inventory. All data is stored through SB-DatabaseCore.
+
+depend:
+  - SB-DatabaseCore
+
+load: POSTWORLD
+
+commands:
+  profile:
+    description: Profile management command
+    aliases: [profiles, prof]
+    usage: /profile <subcommand>
+    permission: sbprofiles.use
+
+permissions:
+  sbprofiles.use:
+    description: Allows use of /profile commands
+    default: true
+  sbprofiles.admin:
+    description: Admin-level profile management
+    default: op
+  sbprofiles.extra:
+    description: Allows extra profile slots beyond the default limit
+    default: false

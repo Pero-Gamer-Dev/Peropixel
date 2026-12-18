@@ -1,0 +1,32 @@
+name: SB-Items
+version: '1.2.3'
+main: com.peropixel.sbitems.SBItems
+api-version: '1.21'
+author: Peropixel
+description: Stat-driven Custom Item Ecosystem for Peropixel SkyBlock.
+
+depend:
+  - SB-DatabaseCore
+softdepend:
+  - SB-Economy
+  - SB-Skills
+  - SB-Minions
+  - SB-Profiles
+  - SB-Crafting
+
+load: POSTWORLD
+
+commands:
+  item:
+    description: SBItems command
+    aliases: [items, sbi]
+    usage: /item <subcommand>
+    permission: sbitems.use
+
+permissions:
+  sbitems.use:
+    description: Use /item menu and info
+    default: true
+  sbitems.admin:
+    description: Admin item commands (give, reload, edit, list)
+    default: op

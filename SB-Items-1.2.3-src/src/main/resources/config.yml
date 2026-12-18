@@ -1,0 +1,29 @@
+# SB-Items Configuration
+items:
+  # Stat scaling per skill level (multiplied onto relevant stats)
+  skill-stat-scale-per-level: 0.005
+
+  # Evolution XP thresholds per level [0, L1, L2, L3, L4, L5]
+  evolution-thresholds: [0, 100, 300, 700, 1500, 3000]
+
+  # RNG roll: max bonus % per stat (0.20 = 20%)
+  rng-max-bonus: 0.20
+
+  # Upgrade cost: mutation essence = current_level + 1
+  upgrade-essence-cost-formula: "level+1"
+
+  # Smart item: bonus % granted for dominant playstyle
+  smart-bonus-pct: 0.10
+
+  # Stat refresh interval (ticks) for online players
+  stat-refresh-ticks: 100
+
+combat:
+  # Base HP before SBItem HEALTH stat
+  base-hp: 20.0
+  # Base movement speed before SBItem SPEED stat
+  base-speed: 0.1
+  # Bleed tick interval (ticks) — 20 = 1 second
+  bleed-tick-interval: 20
+
+debug: false

@@ -1,0 +1,23 @@
+collections:
+  # XP thresholds per tier [Tier1, Tier2, Tier3, Tier4, Tier5]
+  xp-thresholds: [1000, 5000, 20000, 75000, 250000]
+
+  # Auto-save interval in ticks (6000 = 5 minutes)
+  auto-save-ticks: 6000
+
+  # Broadcast tier-up announcements for tier >= this level
+  broadcast-tier-minimum: 4
+
+  # XP amounts per action
+  xp-rates:
+    ore-break: 10
+    log-break: 5
+    crop-harvest: 8
+    mob-kill-per-hp: 0.5
+    fish-catch: 15
+    armor-damage-taken: 2
+    artifact-use: 5
+    craft-item: 3
+    enchant-use: 20
+
+debug: false

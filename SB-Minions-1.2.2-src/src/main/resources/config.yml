@@ -1,0 +1,29 @@
+debug: false
+
+minions:
+  # Minion types everyone has unlocked from the start. Others unlock when a player places or receives one.
+  starter-unlocked: [COBBLESTONE, WHEAT, OAK, ZOMBIE, FISHING]
+  default-max-per-island: 5
+  slots-per-island-level: 1
+  hard-cap-per-island: 25
+  default-storage-capacity: 15
+  offline-speed-multiplier: 0.5
+  batch-size: 50
+  tick-interval-ticks: 20
+  energy:
+    max: 1000
+    per-action-base: 10
+    recharge-item: GLOWSTONE_DUST
+    recharge-amount: 100
+
+upgrades:
+  base-tier-cost: 1000.0
+  tier-cost-multiplier: 2.0
+  module-slot-unlock-cost: 5000.0
+
+auto-sell:
+  price-fraction: 0.85
+
+events:
+  enabled: true
+  check-interval-seconds: 120

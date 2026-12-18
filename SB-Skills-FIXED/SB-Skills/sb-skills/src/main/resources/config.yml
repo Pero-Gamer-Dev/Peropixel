@@ -1,0 +1,39 @@
+# =====================================================
+#  SB-Skills configuration
+# =====================================================
+
+# Base XP granted per action, before path/path-upgrade multipliers.
+xp:
+  mining:
+    ore-break: 15
+    stone-break: 2
+  farming:
+    crop-harvest: 5
+    animal-breed: 10
+  combat:
+    hostile-kill: 20
+    boss-kill: 100
+  foraging:
+    log-break: 8
+  fishing:
+    normal-catch: 12
+    treasure-catch: 60
+    junk-catch: 3
+
+# Tokens granted per skill level-up (multiplied by levels gained in one grant).
+tokens-per-level: 2
+
+# Cost in skill tokens to upgrade a chosen path's perk tree by one level
+# (max 5 levels per path, +10% to that path's perks per level).
+path-upgrade-token-cost: 3
+
+# Active ability settings
+abilities:
+  # Level required to unlock the active ability for a skill.
+  unlock-level: 15
+  # Whether using the ability requires sneaking + right-click with any item
+  # (false = command-only via /skill ability <skill>)
+  allow-item-trigger: true
+
+# When true, logs XP grants and level-ups to console (debugging).
+debug: false

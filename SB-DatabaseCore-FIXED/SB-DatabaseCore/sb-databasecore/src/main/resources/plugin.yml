@@ -1,0 +1,11 @@
+name: SB-DatabaseCore
+version: '${project.version}'
+main: com.peropixel.sbcore.SBDatabaseCore
+api-version: '1.21'
+author: Peropixel
+description: >-
+  Central database core for the Peropixel SkyBlock network. Provides MySQL
+  connection pooling (HikariCP), async player/island data access, an in-memory
+  cache, an auto-save system and a public API for dependent plugins
+  (SB-Islands, SB-Items, SB-Economy, SB-Skills, SB-Dungeons, SB-Generators).
+load: STARTUP

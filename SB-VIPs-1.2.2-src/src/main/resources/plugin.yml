@@ -1,0 +1,69 @@
+name: SB-VIPs
+version: "1.2.5"
+main: com.peropixel.sbvips.SBVIPs
+api-version: "1.21"
+author: Peropixel
+description: Premium gems, paid shop, fire sales, boosts, and store integration.
+
+softdepend:
+  - SB-DatabaseCore
+  - SB-Economy
+  - SB-Items
+  - SB-Islands
+  - SB-Skills
+  - SB-Collections
+  - SB-Profiles
+  - SB-Hub
+  - SB-Menus
+
+load: POSTWORLD
+
+commands:
+  rankshop:
+    description: Open the Rank Shop (gems)
+    aliases: [rs]
+    usage: /rankshop
+  cosmaticshop:
+    description: Open the Cosmetic Shop (gems)
+    aliases: [cosmeticshop, cs]
+    usage: /cosmaticshop
+  paidshop:
+    description: Open the Paid Shop
+    aliases: [ps]
+    usage: /paidshop
+  firesale:
+    description: Open the Fire Sale
+    aliases: [fs]
+    usage: /firesale
+  vips:
+    description: VIP premium commands
+  vips:
+    description: VIP premium commands
+    aliases: [sbvips, gems]
+    usage: /vips [balance|transactions|boosts|daily|gems|shop|rankshop|cosmeticshop|firesale|boost|store|reload|debug]
+  lootbox:
+    description: Open lootboxes or buy keys/lootboxes
+    aliases: [lb]
+    usage: /lootbox [shop|all|keys|buy]
+  gift:
+    description: Gift a rank to another player
+    usage: /gift <player> <rank>
+
+permissions:
+  sbvips.admin:
+    description: Full SB-VIPs admin
+    default: op
+  sbvips.admin.gems:
+    default: op
+  sbvips.admin.shop:
+    default: op
+  sbvips.admin.firesale:
+    default: op
+  sbvips.admin.boost:
+    default: op
+  sbvips.admin.reload:
+    default: op
+  sbvips.admin.debug:
+    default: op
+  sbvips.admin.store:
+    default: op

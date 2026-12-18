@@ -1,0 +1,33 @@
+checks:
+  movement:
+    enabled: true
+    max-horizontal-bps: 12.5
+    max-vertical-bps: 18.0
+  combat:
+    enabled: true
+    max-reach: 4.8
+    min-attack-ms: 40
+  interaction:
+    enabled: true
+    max-distance: 7.0
+  automation:
+    enabled: true
+    repeat-window: 16
+    repeat-threshold: 14
+  inventory:
+    enabled: true
+    max-clicks-per-second: 22
+  mining:
+    enabled: true
+    max-breaks-per-second: 18
+  farming:
+    enabled: true
+    max-breaks-per-second: 16
+  fishing:
+    enabled: true
+    min-catch-ms: 250
+  economy:
+    enabled: true
+  network:
+    enabled: true
+    high-ping-ms: 350

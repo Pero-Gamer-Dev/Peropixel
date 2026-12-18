@@ -1,0 +1,273 @@
+# ============================================================
+# PEROPIXEL NETWORK - SKYBLOCK
+# TAB plugin main configuration
+# Based on the current TAB config structure (config-version: 7)
+# ============================================================
+
+# ------------------------------------------------------------
+# SB-TAB settings (1.2.1)
+# ------------------------------------------------------------
+sbtab-config-version: 2
+
+# Number shown for %maxplayers% in the tablist, scoreboard and server list.
+max-players: 100
+# Also try to raise the real player cap at runtime (best effort, see console).
+apply-max-players-to-server: true
+apply-max-players-to-server-list: true
+
+# Sort the tablist by SB-Admins rank weight (highest rank first).
+sort-by-rank: true
+
+# How often the tablist and scoreboard refresh (20 ticks = 1 second).
+refresh-ticks: 20
+
+# Extra placeholders: %rank% (rank display name), %prefix% (rank prefix),
+# %online%, %maxplayers%, %player%, %ping%, %sbeconomy_balance%
+
+# https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Header-&-Footer
+header-footer:
+  enabled: true
+  designs:
+    default:
+      header:
+        - ""
+        - "&6&lPEROPIXEL NETWORK"
+        - "&7A New Skyblock Adventure"
+        - ""
+        - "&fPlayers Online: &a%online%&7/&f%maxplayers%"
+        - "&8&m----------------------------------------"
+      footer:
+        - "&8&m----------------------------------------"
+        - "&7Explore. Build. Conquer."
+        - "&7Use &f/quest &7to view your quests"
+        - ""
+        - "&eplay.peropixel.net"
+        - ""
+
+# https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Tablist-name-formatting
+tablist-name-formatting:
+  enabled: true
+  disable-condition: "%world%=disabledworld"
+
+# https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Nametags
+scoreboard-teams:
+  enabled: true
+  enable-collision: true
+  invisible-nametags: false
+  anti-override: true
+  sorting-types:
+    - "GROUPS:owner,developer,manager,sr.admin,jr.admin,sr.mod,jr.mod,builder,vip,mvp,default"
+    - "PLACEHOLDER_A_TO_Z:%player%"
+  case-sensitive-sorting: false
+  can-see-friendly-invisibles: false
+  disable-condition: "%world%=disabledworld"
+
+# https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Playerlist-Objective
+playerlist-objective:
+  enabled: true
+  value: "%ping%"
+  fancy-value: "&7%ping%ms"
+  title: "&ePing"
+  render-type: INTEGER
+  disable-condition: "%world%=disabledworld"
+
+# https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Belowname
+belowname-objective:
+  enabled: false
+  value: "%health%"
+  fancy-value: "&c%health%"
+  fancy-value-default: "NPC"
+  title: "&cHealth"
+  disable-condition: "%world%=disabledworld"
+
+# https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Spectator-fix
+prevent-spectator-effect:
+  enabled: false
+
+# https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Bossbar
+bossbar:
+  enabled: false
+  toggle-command: /bossbar
+  remember-toggle-choice: false
+  hidden-by-default: false
+  bars:
+    ServerInfo:
+      style: "PROGRESS"
+      color: "YELLOW"
+      progress: "100"
+      text: "&6&lPEROPIXEL NETWORK &8| &eplay.peropixel.net"
+
+# https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Scoreboard
+# NOTE: TAB's scoreboard feature may require a paid TAB license/version.
+scoreboard:
+  enabled: true
+  toggle-command: /sb
+  remember-toggle-choice: true
+  hidden-by-default: false
+  delay-on-join-milliseconds: 0
+  scoreboards:
+    peropixel-skyblock:
+      title: "&6&lPEROPIXEL"
+      lines:
+        - "&8&m----------------------"
+        - "&b&lSKYBLOCK"
+        - ""
+        - "&fTime: &e%sbtab_time%"
+        - "&fZone: &a%sbtab_zone%"
+        - ""
+        - "&fPlayers: &a%online%&7/&f%maxplayers%"
+        - ""
+        - "&6&lSTARTER QUEST"
+        - "&7Quest: &e%sbtab_tutorial_current%"
+        - "&7Progress: &a%sbtab_tutorial_progress%"
+        - "&e%sbtab_tutorial_progress_bar% %sbtab_tutorial_percentage%"
+        - "&7Tutorial: &a%sbtab_tutorial_completed%&7/&f%sbtab_tutorial_total%"
+        - ""
+        - "&fWallet:"
+        - "&6%sbeconomy_balance% Coins"
+        - ""
+        - "&7/quest  /hub  /skills"
+        - "&8&m----------------------"
+        - "&eplay.peropixel.net"
+
+# https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Layout
+layout:
+  enabled: false
+  direction: COLUMNS
+  default-skin: mineskin:37e93c8e12cd426cb28fce31969e0674
+  enable-remaining-players-text: true
+  remaining-players-text: "... and %s more"
+  empty-slot-ping-value: 1000
+  layouts:
+    default:
+      slot-count: 80
+      fixed-slots: []
+      groups:
+        staff:
+          display-condition: "permission:tab.staff"
+          slots:
+            - "1-20"
+        players:
+          slots:
+            - "21-80"
+
+# https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Ping-Spoof
+ping-spoof:
+  enabled: false
+  value: 0
+
+# https://github.com/NEZNAMY/TAB/wiki/Feature-guide:-Global-playerlist
+global-playerlist:
+  enabled: false
+  display-others-as-spectators: false
+  display-vanished-players-as-spectators: true
+  isolate-unlisted-servers: false
+  update-latency: false
+  spy-servers:
+    - spyserver1
+    - spyserver2
+  server-groups:
+    lobbies:
+      - lobby1
+      - lobby2
+    minigames:
+      - skyblock
+      - bedwars
+
+# Placeholder formatting and refresh settings
+placeholders:
+  date-format: "dd.MM.yyyy"
+  time-format: "[HH:mm:ss]"
+  time-offset: 0
+  register-tab-expansion: false
+  locale: en-US
+
+# Placeholder output replacements
+placeholder-output-replacements: {}
+
+# Conditional placeholders
+conditions: {}
+
+# Placeholder refresh intervals (milliseconds)
+placeholder-refresh-intervals:
+  default-refresh-interval: 500
+  "%server_uptime%": 1000
+  "%server_tps_1_colored%": 1000
+  "%server_unique_joins%": 5000
+  "%player_health%": 200
+  "%player_ping%": 1000
+  "%vault_prefix%": 1000
+
+# Group assignment
+assign-groups-by-permissions: false
+primary-group-finding-list:
+  - owner
+  - developer
+  - manager
+  - sr.admin
+  - jr.admin
+  - sr.mod
+  - jr.mod
+  - builder
+  - vip
+  - mvp
+  - default
+
+permission-refresh-interval: 1000
+debug: false
+
+# MySQL storage for TAB's own data (not required for a single server)
+mysql:
+  enabled: false
+  host: 127.0.0.1
+  port: 3306
+  database: tab
+  username: user
+  password: password
+  useSSL: true
+
+# Proxy support - leave disabled for a standalone Paper server.
+# If this is a backend behind Velocity/Bungee, configure TAB proxy support
+# according to your network setup and install TAB on the proxy as required.
+proxy-support:
+  enabled: false
+  channel-name-suffix: "custom"
+  type: PLUGIN
+  plugin:
+    name: RedisBungee
+  redis:
+    url: "redis://:password@localhost:6379/0"
+  rabbitmq:
+    exchange: "plugin"
+    url: "amqp://guest:guest@localhost:5672/%2F"
+
+components:
+  minimessage-support: true
+  disable-shadow-for-heads: true
+
+# Internal TAB configuration version. Do not change manually.
+config-version: 7
+
+# ============================================================
+# BUKKIT / PAPER ONLY
+# ============================================================
+per-world-playerlist:
+  enabled: false
+  allow-bypass-permission: false
+  ignore-effect-in-worlds:
+    - ignoredworld
+    - build
+  shared-playerlist-world-groups:
+    lobby:
+      - lobby1
+      - lobby2
+    minigames:
+      - paintball
+      - bedwars
+  compensate-for-packetevents-bug: false
+
+# ============================================================
+# PROXY ONLY - unused on a standalone Paper installation
+# ============================================================
+use-bukkit-permissions-manager: false
+use-online-uuid-in-tablist: true

@@ -1,0 +1,23 @@
+quests:
+  # Auto-save interval in ticks (6000 = 5 minutes)
+  auto-save-ticks: 6000
+
+  # Daily reset hour (0 = midnight server time)
+  daily-reset-hour: 0
+
+  # Max active quests per player at once (0 = unlimited)
+  max-active: 10
+
+  # Max daily rerolls per player
+  max-daily-rerolls: 1
+
+  # Broadcast quest completions at this difficulty or above (1-5)
+  broadcast-difficulty-min: 5
+
+  # Reputation cooldown reduction per level (0.05 = 5%)
+  rep-cooldown-reduction: 0.05
+
+  # Hidden quest trigger: show in GUI after player discovers them
+  hidden-quest-auto-reveal: true
+
+debug: false

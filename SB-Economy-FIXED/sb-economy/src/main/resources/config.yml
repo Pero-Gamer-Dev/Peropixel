@@ -1,0 +1,54 @@
+# =====================================================
+#  SB-Economy configuration
+# =====================================================
+
+economy:
+  # Display name of the currency (singular and plural)
+  currency-name: "Coin"
+  currency-name-plural: "Coins"
+
+  # Symbol shown before amounts in chat (leave empty for none)
+  currency-symbol: "🪙"
+
+  # Starting balance for brand-new players
+  starting-balance: 500.0
+
+  # Maximum balance a player can hold (0 = unlimited)
+  max-balance: 0.0
+
+  # Minimum amount allowed for /pay and /eco operations
+  min-transaction: 0.01
+
+  # Maximum amount for a single /pay transfer (0 = unlimited)
+  max-pay: 0.0
+
+  # Transaction history: how many entries to keep per player in the DB.
+  # Older entries are pruned automatically. 0 = keep all.
+  max-history-entries: 50
+
+# /pay cooldown in seconds (0 = no cooldown)
+pay-cooldown-seconds: 3
+
+# Broadcast admin /eco changes to all admins with sbeconomy.admin.notify
+broadcast-admin-changes: true
+
+# How many entries to show per page in /baltop
+baltop-page-size: 10
+
+# When true, logs every transaction (useful for debugging)
+debug: false
+
+# =====================================================
+#  Bank system
+# =====================================================
+bank:
+  # How often to apply daily interest to outstanding loans.
+  # Default is every 24 real-time hours.
+  interest-check-interval-hours: 24
+
+  # Upgrade fee overrides (leave blank to use the defaults in BankAccount.java)
+  # first-upgrade-fee: 5000000
+  # upgrade-fee-per-level: 10000000
+  # max-upgrades: 10
+  # base-deposit-limit: 10000000
+  # limit-per-upgrade: 10000000

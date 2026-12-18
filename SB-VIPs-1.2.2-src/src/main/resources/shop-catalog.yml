@@ -1,0 +1,170 @@
+# Catalog used by the rotation generator. At least 4 legendary required.
+entries:
+  void_crown:
+    name: "Void Crown"
+    rarity: LEGENDARY
+    price: 250
+    reward_type: ITEM
+    reward_id: void_crown
+    material: NETHERITE_HELMET
+    description: "A crown forged in the void."
+    stock_type: ROTATION
+    stock: 25
+    purchase_limit: 1
+    weight: 10
+  dragonblade:
+    name: "Dragonblade"
+    rarity: LEGENDARY
+    price: 300
+    reward_type: ITEM
+    reward_id: dragonblade
+    material: NETHERITE_SWORD
+    description: "Legendary dragon-forged blade."
+    stock_type: ROTATION
+    stock: 20
+    purchase_limit: 1
+    weight: 10
+  celestial_pickaxe:
+    name: "Celestial Pickaxe"
+    rarity: LEGENDARY
+    price: 200
+    reward_type: ITEM
+    reward_id: celestial_pickaxe
+    material: NETHERITE_PICKAXE
+    description: "Mines with starlight."
+    stock_type: ROTATION
+    stock: 20
+    purchase_limit: 1
+    weight: 10
+  phoenix_artifact:
+    name: "Phoenix Artifact"
+    rarity: LEGENDARY
+    price: 450
+    reward_type: ITEM
+    reward_id: phoenix_artifact
+    material: BLAZE_POWDER
+    description: "Relic of rebirth."
+    stock_type: ROTATION
+    stock: 10
+    purchase_limit: 1
+    weight: 8
+  storm_relic:
+    name: "Storm Relic"
+    rarity: LEGENDARY
+    price: 350
+    reward_type: ITEM
+    reward_id: storm_relic
+    material: TRIDENT
+    description: "Bottled thunder."
+    stock_type: ROTATION
+    stock: 12
+    purchase_limit: 1
+    weight: 8
+  shadow_cloak:
+    name: "Shadow Cloak"
+    rarity: EPIC
+    price: 150
+    reward_type: ITEM
+    reward_id: shadow_cloak
+    material: ELYTRA
+    description: "Wrap yourself in night."
+    stock_type: ROTATION
+    stock: 30
+    purchase_limit: 2
+    weight: 12
+  crystal_tool:
+    name: "Crystal Tool"
+    rarity: EPIC
+    price: 120
+    reward_type: ITEM
+    reward_id: crystal_tool
+    material: DIAMOND_PICKAXE
+    description: "Crystal-edged tool."
+    stock_type: ROTATION
+    stock: 30
+    purchase_limit: 2
+    weight: 12
+  storm_pendant:
+    name: "Storm Pendant"
+    rarity: EPIC
+    price: 180
+    reward_type: ITEM
+    reward_id: storm_pendant
+    material: HEART_OF_THE_SEA
+    description: "Hums with lightning."
+    stock_type: ROTATION
+    stock: 25
+    purchase_limit: 2
+    weight: 10
+  lucky_charm:
+    name: "Lucky Charm"
+    rarity: RARE
+    price: 60
+    reward_type: ITEM
+    reward_id: lucky_charm
+    material: SUNFLOWER
+    description: "A little extra luck."
+    stock_type: ROTATION
+    stock: 50
+    purchase_limit: 3
+    weight: 16
+  explorer_token:
+    name: "Explorer Token"
+    rarity: RARE
+    price: 80
+    reward_type: COINS
+    reward_id: "25000"
+    material: MAP
+    description: "Grants 25,000 coins."
+    stock_type: ROTATION
+    stock: 40
+    purchase_limit: 3
+    weight: 16
+  farming_boost:
+    name: "2x Farming Boost"
+    rarity: RARE
+    price: 30
+    reward_type: BOOST
+    reward_id: FARMING
+    material: WHEAT
+    description: "2x Farming for 30 minutes."
+    stock_type: UNLIMITED
+    stock: 0
+    purchase_limit: 0
+    weight: 20
+  mining_boost:
+    name: "2x Mining Boost"
+    rarity: RARE
+    price: 30
+    reward_type: BOOST
+    reward_id: MINING
+    material: IRON_PICKAXE
+    description: "2x Mining for 30 minutes."
+    stock_type: UNLIMITED
+    stock: 0
+    purchase_limit: 0
+    weight: 20
+  island_expand:
+    name: "Island Expansion"
+    rarity: EPIC
+    price: 200
+    reward_type: ISLAND_EXPAND
+    reward_id: "1"
+    material: GRASS_BLOCK
+    description: "Ask SB-Islands to expand your island."
+    stock_type: PLAYER
+    stock: 3
+    purchase_limit: 3
+    weight: 6
+  coin_pack:
+    name: "Coin Crate"
+    rarity: RARE
+    price: 50
+    reward_type: COINS
+    reward_id: "50000"
+    material: GOLD_INGOT
+    description: "50,000 Skyblock coins."
+    stock_type: UNLIMITED
+    stock: 0
+    purchase_limit: 0
+    weight: 14

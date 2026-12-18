@@ -1,0 +1,40 @@
+name: SB-Quests
+version: '1.0.0'
+main: com.peropixel.sbquests.SBQuests
+api-version: '1.21'
+author: Peropixel
+description: Quest System for Peropixel SkyBlock.
+
+depend:
+  - SB-DatabaseCore
+softdepend:
+  - SB-Skills
+  - SB-Collections
+  - SB-Crafting
+  - SB-Items
+  - SB-Economy
+  - SB-Minions
+  - SB-Islands
+  - SB-Profiles
+  - SB-Enchanting
+
+load: POSTWORLD
+
+commands:
+  quest:
+    description: Quest system
+    aliases: [quests, q]
+    usage: /quest [subcommand]
+    permission: sbquests.use
+  quests:
+    description: Alias for /quest
+    usage: /quests [subcommand]
+    permission: sbquests.use
+
+permissions:
+  sbquests.use:
+    description: Use the quest system
+    default: true
+  sbquests.admin:
+    description: Admin quest commands
+    default: op

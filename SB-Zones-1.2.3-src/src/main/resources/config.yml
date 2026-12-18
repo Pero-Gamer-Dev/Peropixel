@@ -1,0 +1,33 @@
+zones:
+  # Auto-save interval in ticks (12000 = 10 minutes)
+  auto-save-ticks: 12000
+
+  # Default regen delay for new zones if type defaults not applied (ticks)
+  default-regen-delay-ticks: 6000
+
+  # Show entry title on zone entry
+  show-entry-titles: true
+
+  # Use action bar for deny messages (vs chat)
+  use-action-bar: true
+
+  # Max volume a single zone can cover (0 = unlimited)
+  max-zone-volume: 0
+
+  # Whether to check SB-Skills requirements
+  check-skill-requirements: true
+
+  # Whether to check SB-Collections requirements
+  check-collection-requirements: true
+
+regen:
+  # Global multiplier applied on top of per-zone regen speed (1.0 = normal)
+  speed-multiplier: 1.0
+
+  # Play particles when blocks regen
+  regen-particles: true
+
+  # Max blocks restored per tick globally across all zones
+  max-blocks-per-tick: 10
+
+debug: false

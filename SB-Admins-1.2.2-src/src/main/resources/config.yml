@@ -1,0 +1,130 @@
+# SB-Admins — native staff platform
+prefix: "&8[&cAdmins&8]&r "
+
+ranks:
+  # Assigned automatically the first time a player joins.
+  default: member
+  auto-assign: true
+  announce-default: false
+
+# Cross-plugin permission packs applied by rank.
+# Other Peropixel plugins check these nodes; SB-Admins attaches them natively.
+# A pack is merged with the pack of the same name in ranks.yml (nodes from both are granted).
+permission-packs:
+  player:
+    - sbeconomy.balance
+    - sbeconomy.pay
+    - sbeconomy.baltop
+    - sbislands.use
+    - sbitems.use
+    - sbmenus.use
+    - sbhub.bazaar
+    - sbhub.shop
+    - sbhub.spawn
+    - sbhub.barn
+    - sbprofiles.use
+    - sbskills.use
+    - sbcollections.use
+    - sbcrafting.use
+    - sbenchanting.use
+    - sbminions.use
+    - sbquests.use
+    - sbzones.use
+    - sbadmins.member
+    - sbadmins.report
+  staff:
+    - sbadmins.use
+    - sbadmins.staffchat
+    - sbadmins.sc
+    - sbadmins.report
+    - sbadmins.tp
+    - sbadmins.reports
+  moderation:
+    - sbadmins.warn
+    - sbadmins.freeze
+    - sbadmins.unfreeze
+    - sbadmins.kick
+    - sbadmins.mute
+    - sbadmins.tempmute
+    - sbadmins.unmute
+    - sbadmins.tempban
+    - sbadmins.vanish
+    - sbadmins.unvanish
+  administration:
+    - sbadmins.panel
+    - sbadmins.ban
+    - sbadmins.unban
+    - sbadmins.invsee
+    - sbadmins.endersee
+    - sbadmins.nick
+    - sbadmins.nick.others
+    - sbadmins.staff.manage
+  management:
+    - sbadmins.rank.manage
+    - sbadmins.server.manage
+    - sbadmins.staff.manage
+  developer:
+    - sbadmins.*
+    - sbadmins.debug
+  owner:
+    - "sbadmins.*"
+    - "minecraft.command.*"
+  vip:
+    - sbvips.use
+  mvp:
+    - sbminions.bypass.limit
+
+hierarchy:
+  # executor.weight must be strictly greater than target.weight
+  allow-equal: false
+  protect-console: true
+  # Server operators skip permission checks (an explicit "-node" on the player still wins).
+  ops-bypass: true
+
+chat:
+  enabled: true
+  format: "{prefix}{name}{suffix}&7: &f{message}"
+  staff-chat-format: "&8[&cSC&8] {prefix}{name}&7: &f{message}"
+
+tab:
+  enabled: true
+
+join:
+  hide-vanished: true
+  silent-vanish-join: true
+
+moderation:
+  default-kick-reason: "Kicked by staff"
+  default-ban-reason: "Banned by staff"
+  default-mute-reason: "Muted by staff"
+  default-warn-reason: "Warned by staff"
+  freeze-deny-commands: true
+  freeze-allowed-commands:
+    - "msg"
+    - "tell"
+    - "r"
+    - "reply"
+  max-warns-before-tempban: 5
+  auto-tempban-duration: "7d"
+
+vanish:
+  flight: true
+  night-vision: true
+  hide-from-tab: true
+  suppress-pickup: true
+  suppress-damage: true
+
+nick:
+  allow-self: true
+  min-length: 3
+  max-length: 16
+  blocked:
+    - "owner"
+    - "admin"
+    - "mod"
+
+storage:
+  # yaml is always used. DatabaseCore is optional and used when present.
+  prefer-database: true
+
+debug: false

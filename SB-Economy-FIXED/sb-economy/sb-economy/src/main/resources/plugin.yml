@@ -1,0 +1,92 @@
+name: SB-Economy
+version: '${project.version}'
+main: com.peropixel.sbeconomy.SBEconomy
+api-version: '1.21'
+author: Peropixel
+description: >-
+  Full-featured SkyBlock economy with coins, bank accounts, upgradeable deposit
+  limits, 3-tier loan system with interest, transaction history and leaderboard.
+  All data backed by SB-DatabaseCore.
+
+depend:
+  - SB-DatabaseCore
+
+load: POSTWORLD
+
+commands:
+  balance:
+    description: Check coin balance
+    aliases: [bal, coins, money]
+    usage: /balance [player]
+    permission: sbeconomy.balance
+  pay:
+    description: Send coins to another player
+    aliases: [transfer]
+    usage: /pay <player> <amount>
+    permission: sbeconomy.pay
+  eco:
+    description: Admin economy commands
+    aliases: [economy]
+    usage: /eco <add|remove|set|reset|history> <player> [amount]
+    permission: sbeconomy.admin
+  baltop:
+    description: Top balances leaderboard
+    aliases: [balancetop, topbalance]
+    usage: /baltop [page]
+    permission: sbeconomy.baltop
+  bank:
+    description: Open the bank GUI
+    aliases: [mybank]
+    usage: /bank
+    permission: sbeconomy.bank
+  deposit:
+    description: Deposit coins into your bank
+    usage: /deposit <amount|all>
+    permission: sbeconomy.bank
+  withdraw:
+    description: Withdraw coins from your bank
+    usage: /withdraw <amount|all>
+    permission: sbeconomy.bank
+  loan:
+    description: Manage bank loans
+    usage: /loan [take|repay|info] [args...]
+    permission: sbeconomy.bank
+  ah:
+    description: Auction House
+    aliases: [auction, auctionhouse]
+    usage: /ah [open|sell|cancel|search]
+    permission: sbeconomy.auction
+  trade:
+    description: Player trading
+    aliases: [tr]
+    usage: /trade <player|accept|decline|cancel>
+    permission: sbeconomy.trade
+
+permissions:
+  sbeconomy.balance:
+    description: Check own balance
+    default: true
+  sbeconomy.balance.others:
+    description: Check other players' balances
+    default: true
+  sbeconomy.pay:
+    description: Pay other players
+    default: true
+  sbeconomy.baltop:
+    description: View balance leaderboard
+    default: true
+  sbeconomy.bank:
+    description: Use the bank system (deposit, withdraw, loans)
+    default: true
+  sbeconomy.admin:
+    description: Admin economy commands
+    default: op
+  sbeconomy.admin.notify:
+    description: Receive notifications of admin eco changes
+    default: op
+  sbeconomy.auction:
+    description: Use the auction house
+    default: true
+  sbeconomy.trade:
+    description: Trade with other players
+    default: true

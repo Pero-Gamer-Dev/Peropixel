@@ -1,0 +1,39 @@
+name: SB-Crafting
+version: '1.2.3'
+main: com.peropixel.sbcrafting.SBCrafting
+api-version: '1.21'
+author: Peropixel
+description: Advanced Crafting Ecosystem for Peropixel SkyBlock.
+
+depend:
+  - SB-DatabaseCore
+softdepend:
+  - SB-Economy
+  - SB-Skills
+  - SB-Minions
+  - SB-Profiles
+
+load: POSTWORLD
+
+commands:
+  craft:
+    description: Crafting commands
+    aliases: [crafting]
+    usage: /craft <subcommand>
+    permission: sbcrafting.use
+  recipe:
+    description: Recipe commands
+    aliases: [recipes]
+    usage: /recipe <subcommand>
+    permission: sbcrafting.use
+
+permissions:
+  sbcrafting.use:
+    description: Use the crafting system
+    default: true
+  sbcrafting.admin:
+    description: Admin crafting commands
+    default: op
+  sbcrafting.bypass.unlock:
+    description: Craft without unlocking recipes
+    default: op

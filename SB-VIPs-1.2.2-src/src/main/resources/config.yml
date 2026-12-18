@@ -1,0 +1,47 @@
+currency:
+  name: "Gems"
+  singular_name: "Gem"
+  plural_name: "Gems"
+  symbol: "♦"
+  conversion:
+    gems_per_usd: 10
+    usd_per_gem: 0.10
+    reference_currency: "USD"
+  display:
+    show_symbol: true
+    show_usd_reference: true
+
+shop:
+  enabled: true
+  rotation_hours: 24
+  minimum_legendary: 4
+  entries:
+    legendary: 4
+    epic: 3
+    rare: 2
+
+boosts:
+  default_multiplier: 2.0
+  default_duration_minutes: 30
+  stacking: EXTEND
+  offline_time: false
+  price_gems: 30
+
+fire_sale:
+  enabled: true
+  allow_empty: true
+
+daily_bonus:
+  enabled: true
+  amount: 50000
+  cooldown_hours: 24
+  entitlement: DAILY_COIN_BONUS
+  require_entitlement: false
+
+security:
+  transaction_timeout_seconds: 15
+  duplicate_protection: true
+  idempotency: true
+  store_secret: "CHANGE_ME_STORE_SECRET"
+
+debug: false

@@ -1,0 +1,34 @@
+name: SB-Combat
+version: '1.2.3'
+main: com.peropixel.sbcombat.SBCombat
+api-version: '1.21'
+author: Peropixel
+description: Custom mob AI, damage engine, abilities, boss system, and loot for Peropixel SkyBlock.
+
+depend:
+  - SB-DatabaseCore
+softdepend:
+  - SB-Economy
+  - SB-Skills
+  - SB-Items
+  - SB-Collections
+  - SB-Quests
+  - SB-Profiles
+  - SB-Zones
+
+load: POSTWORLD
+
+commands:
+  combat:
+    description: SB-Combat admin command
+    aliases: [sbcombat, mob]
+    usage: /combat <spawn|kill|info|list|stats|reload>
+    permission: sbcombat.admin
+
+permissions:
+  sbcombat.admin:
+    description: Full combat system administration
+    default: op
+  sbcombat.bypass:
+    description: Bypass custom mob targeting
+    default: op

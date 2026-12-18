@@ -1,0 +1,73 @@
+name: SB-Menus
+version: '1.0.0'
+main: com.peropixel.sbmenus.SBMenus
+api-version: '1.21'
+author: Peropixel
+description: Central SkyBlock menu, Nether Star, utilities, and Armor Vault.
+
+depend: []
+softdepend:
+  - SB-DatabaseCore
+  - SB-Economy
+  - SB-Skills
+  - SB-Items
+  - SB-Collections
+  - SB-Crafting
+  - SB-Enchanting
+  - SB-Islands
+  - SB-Minions
+  - SB-Profiles
+  - SB-Hub
+  - SB-Combat
+
+load: POSTWORLD
+
+commands:
+  sbmenu:
+    description: Open the SkyBlock menu
+    aliases: [menu, sbmenus, skyblockmenu]
+    usage: /sbmenu
+    permission: sbmenus.use
+  time:
+    description: Show SkyBlock time
+    aliases: [sbtime]
+    usage: /time
+    permission: sbmenus.time
+  waldrop:
+    description: Open the Armor Vault
+    aliases: [armorvault, av, vault]
+    usage: /waldrop
+    permission: sbmenus.armorvault
+  sbmenus:
+    description: SB-Menus admin command
+    usage: /sbmenus <reload|give|remove|debug|vault>
+    permission: sbmenus.admin
+
+permissions:
+  sbmenus.use:
+    description: Open the SkyBlock menu
+    default: true
+  sbmenus.command:
+    description: Use /sbmenu
+    default: true
+  sbmenus.time:
+    description: Use /time
+    default: true
+  sbmenus.armorvault:
+    description: Use the Armor Vault
+    default: true
+  sbmenus.admin:
+    description: Admin commands
+    default: op
+  sbmenus.reload:
+    description: Reload config
+    default: op
+  sbmenus.give:
+    description: Give menu item
+    default: op
+  sbmenus.remove:
+    description: Remove menu item
+    default: op
+  sbmenus.debug:
+    description: Debug menu state
+    default: op

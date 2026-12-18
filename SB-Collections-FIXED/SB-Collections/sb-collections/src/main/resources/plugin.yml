@@ -1,0 +1,34 @@
+name: SB-Collections
+version: '1.0.0'
+main: com.peropixel.sbcollections.SBCollections
+api-version: '1.21'
+author: Peropixel
+description: Progression-based Collection System for Peropixel SkyBlock.
+
+depend:
+  - SB-DatabaseCore
+  - SB-Crafting
+softdepend:
+  - SB-Items
+  - SB-Skills
+  - SB-Minions
+  - SB-Profiles
+  - SB-Enchanting
+  - SB-Economy
+
+load: POSTWORLD
+
+commands:
+  collection:
+    description: Collection system
+    aliases: [col, collections, coll]
+    usage: /collection [category]
+    permission: sbcollections.use
+
+permissions:
+  sbcollections.use:
+    description: Use the collection system
+    default: true
+  sbcollections.admin:
+    description: Admin collection commands
+    default: op
